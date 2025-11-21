@@ -87,5 +87,5 @@ Visit **`http://localhost:3000`** in your browser.
 **Eric Zhou**
 - [GitHub](https://github.com/Violet0725)
 - [LinkedIn](https://www.linkedin.com/in/ericzhou040725)
-- [Portfolio](https://violet0725.github.io/portfolio)
-"""
+- [Portfolio](https://violet0725.github.io/my-portfolio/)
+
