@@ -81,3 +81,11 @@ Visit **`http://localhost:3000`** in your browser.
 2. Click **Generate Playlist**.
 3. (First time only) Check your backend terminal to authorize Spotify access.
 4. Enjoy your new playlist!
+
+## 👤 Author
+
+**Eric Zhou**
+- [GitHub](https://github.com/Violet0725)
+- [LinkedIn](https://www.linkedin.com/in/ericzhou040725)
+- [Portfolio](https://violet0725.github.io/portfolio)
+"""
