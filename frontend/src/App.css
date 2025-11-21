@@ -1,0 +1,67 @@
+body {
+  background-color: #121212;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container { width: 100%; max-width: 500px; padding: 20px; }
+
+.card {
+  background: #181818;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  text-align: center;
+  border: 1px solid #282828;
+}
+
+.logo { color: #1DB954; margin-bottom: 0.5rem; }
+.subtitle { color: #b3b3b3; margin-bottom: 2rem; }
+
+.input-box {
+  width: 100%;
+  height: 100px;
+  background: #282828;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: white;
+  padding: 15px;
+  font-size: 1rem;
+  resize: none;
+  outline: none;
+  margin-bottom: 1rem;
+}
+.input-box:focus { border-color: #1DB954; }
+
+.btn-generate {
+  width: 100%;
+  padding: 15px;
+  background: #1DB954;
+  border: none;
+  border-radius: 50px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+.btn-generate:hover { background: #1ed760; transform: scale(1.02); }
+.btn-generate:disabled { background: #535353; cursor: not-allowed; }
+
+.result-box { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #333; }
+.btn-spotify {
+  display: inline-block;
+  margin-top: 10px;
+  color: #1DB954;
+  text-decoration: none;
+  border: 1px solid #1DB954;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+.btn-spotify:hover { background: #1DB954; color: black; }
+.error-msg { color: #ff5f56; margin-top: 1rem; }
